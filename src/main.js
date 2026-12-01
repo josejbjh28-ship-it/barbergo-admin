@@ -38,25 +38,9 @@ function renderLoginScreen() {
             Ingresar al Panel
           </button>
         </form>
-
-        <div class="pt-4 border-t border-zinc-800 space-y-2">
-          <p class="text-[10px] uppercase font-bold text-zinc-500">Accesos Rápidos (3 Niveles — Pass: password):</p>
-          <div class="grid grid-cols-1 gap-1.5 text-[11px]">
-            <button type="button" data-demo="dueno@softwarebarbers.com" class="px-3 py-2 rounded-lg bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-left text-zinc-300">Nivel 1: Superadministrador (dueno@softwarebarbers.com)</button>
-            <button type="button" data-demo="superadmin@barb01.com" class="px-3 py-2 rounded-lg bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-left text-zinc-300">Nivel 2: Administrador (superadmin@barb01.com)</button>
-            <button type="button" data-demo="barbero@barb01.com" class="px-3 py-2 rounded-lg bg-zinc-950 hover:bg-zinc-800 border border-zinc-800 text-left text-zinc-300">Nivel 3: Operador (barbero@barb01.com)</button>
-          </div>
-        </div>
       </div>
     </div>
   `;
-
-  document.querySelectorAll('[data-demo]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.getElementById('admEmail').value = btn.dataset.demo;
-      document.getElementById('admPass').value = 'password';
-    });
-  });
 
   document.getElementById('formAdminLogin').addEventListener('submit', async (e) => {
     e.preventDefault();
