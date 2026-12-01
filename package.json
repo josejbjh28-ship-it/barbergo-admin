@@ -1,0 +1,15 @@
+{
+  "name": "barbergo-admin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Módulo administrativo independiente para BarberGO GDL (Actividad 4.2) conectado por HTTP+JSON+JWT a la API REST.",
+  "scripts": {
+    "dev": "vite --port 5173 --host",
+    "build": "vite build",
+    "preview": "vite preview --port 5173 --host"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
