@@ -40,7 +40,7 @@ export async function adminLogout() {
   try {
     await apiRequest('/admin/auth/logout', { method: 'POST', auth: true });
   } catch {
-    // limpiar sesión local
+
   } finally {
     localStorage.removeItem(TOKEN_KEY);
     localStorage.removeItem(USER_KEY);
